@@ -552,3 +552,4 @@ cd pytorch_ext && python benchmark_torch.py --dim 1024
 ```
 
 ![PyTorch extension latency chart](results/latency_chart_torch.png)
+
